@@ -30,6 +30,7 @@ The app updates itself. A few seconds after launch (and every few hours while it
 - **Choose your output:** send sound to any playback device, such as a virtual audio cable for OBS or Discord.
 - **Import from Stream Deck or a folder:** **⇪ Import** reads your Stream Deck profiles (sound buttons, names, button images and folders become pads and categories) or any folder of audio. You pick exactly which sounds to bring in, and ones you already have are unticked automatically.
 - **Sound packs:** **📦 Export pack** saves any selection of your sounds (with pictures, names, categories, colors and play actions) into one `.bmpack` file you can share. Friends import it with **⇪ Import → From a sound pack…**, pick what they want, and ones they already have are skipped. Hotkeys and settings are never included.
+- **Add from link:** copy a YouTube (or other video site) link, click **📋 Add from link**, and its audio is downloaded and opened in the editor so you can trim it and save it as a pad. The downloader (yt-dlp) is fetched on first use and keeps itself updated. Please only download audio you have the right to use.
 - **Add sounds easily:** drop audio files (MP3, WAV, OGG, M4A, FLAC) onto the window or use **＋ Add sounds**.
 
 ## Quick start
